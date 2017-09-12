@@ -2,7 +2,7 @@
 If you use windows you will need to first have access to a bash command window.
 Guide for Windows 10 :
 * [link in french](https://korben.info/installer-shell-bash-linux-windows-10.html) 
-* https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/ (in english)
+* [link in english](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/)
 
 For Mac and Linux, simply use the built in terminals.
 
